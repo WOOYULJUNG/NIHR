@@ -93,7 +93,7 @@ done
 Each run appends one row per input corruption to `figures/table/mnist/<csv_name>.csv` with MSE, PSNR and SSIM of the reconstruction against the clean image, the linear-probe accuracy and the recall fraction (`Capacity`).
 The row `none` and the `gaussian` rows 0.1 to 1.0 give the columns $\sigma_I = 0.0$ to $1.0$ of Table 2.
 The 3-D PCA of the latent codes (Figures 1 and 5) is saved to `figures/latent/mnist_<model>/`, and the checkpoint to `pt/mnist_<model>/`.
-The caption of Figure 5 states $T = 10$, so the $\beta$ panels of that figure use `--hop_iter 10`.
+The caption of Figure 5 states $T = 10$, but its $\beta = 10$ panel is the same image as the $T = 5$ panel of Figure 1, so the $\beta$ panels come from the runs above with the default `--hop_iter 5`.
 
 Some settings of this code are not stated in the paper.
 
